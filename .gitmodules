@@ -23,6 +23,9 @@
 [submodule "retroglyph"]
 	path = retroglyph
 	url = https://github.com/wlandau/retroglyph
+[submodule "retrogroup"]
+	path = retrogroup
+	url = https://github.com/wlandau/retrogroup
 [submodule "tarchetypes"]
 	path = tarchetypes
 	url = https://github.com/ropensci/tarchetypes
